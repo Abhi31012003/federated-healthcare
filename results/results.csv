@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1
+Central,0.9599,0.9595,0.9591,0.9592
+IID FedAvg,0.9227,0.927,0.9217,0.9225
+Non-IID FedAvg,0.919,0.9202,0.9181,0.9186
